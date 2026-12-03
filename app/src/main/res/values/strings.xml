@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Character Explorer</string>
+
+    <!-- Navigation -->
+    <string name="nav_characters">Characters</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="navigate_up">Navigate up</string>
+
+    <!-- Characters list -->
+    <string name="characters_title">Characters</string>
+    <string name="search_hint">Search by name</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filter_all">All</string>
+    <string name="status_alive">Alive</string>
+    <string name="status_dead">Dead</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="characters_empty">No character matches your search.</string>
+    <string name="last_known_location">Last known location</string>
+    <string name="status_and_species">%1$s · %2$s</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Character</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="detail_species">Species</string>
+    <string name="detail_type">Type</string>
+    <string name="detail_gender">Gender</string>
+    <string name="detail_origin">Origin</string>
+    <string name="detail_location">Last known location</string>
+    <string name="detail_episodes">Episodes</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_genderless">Genderless</string>
+    <string name="gender_unknown">Unknown</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">No favorites yet.\nOpen a character and tap the heart to save it here.</string>
+
+    <!-- Common -->
+    <string name="retry">Retry</string>
+
+    <!-- Errors -->
+    <string name="error_no_internet">No internet connection. Check your network and try again.</string>
+    <string name="error_timeout">The server took too long to answer. Please try again.</string>
+    <string name="error_not_found">This content could not be found.</string>
+    <string name="error_server">The server is having trouble. Please try again later.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+</resources>
